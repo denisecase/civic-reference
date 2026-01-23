@@ -6,6 +6,7 @@
 ## Notes
 
 - [Transferrable Records](./transferable-records.md)
+- [Gmail forwarding](./gmail-forwarding.md)
 
 ## License
 
