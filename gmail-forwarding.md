@@ -36,7 +36,7 @@ If needed, refine based on role:
 
 Adjust filters and inbox placement accordingly.
 
-## Option 1 (Recommended): Forward Everything to Primary Gmail
+## Step 1 (Recommended): Forward Everything to Primary Gmail
 
 Keep the New Gmail account as the _source of truth_ while operating entirely from Primary Gmail inbox.
 
@@ -47,8 +47,8 @@ Keep the New Gmail account as the _source of truth_ while operating entirely fro
 3. Open **Forwarding and POP/IMAP**.
 4. Click **Add a forwarding address**.
 5. Enter your **Primary Gmail address**.
-6. Google sends a **confirmation code** to the Primary Gmail. (It may appear in "Updates" tab.)
-7. Open that email and confirm.
+6. Open the verification email Google sends to the Primary Gmail. (It may appear in "Updates" tab.)
+7. Click "Confirm" on the verification email.
 
 ### Step 1.2: Turn On Automatic Forwarding
 
@@ -66,7 +66,7 @@ Back in the **New Gmail**:
 
 All messages sent to the new address should automatically appear in the Primary Gmail inbox.
 
-## Option 2 (Highly Useful): Forward + Label for Identity Traceability
+## Step 2 (Highly Useful): Forward + Label for Identity Traceability
 
 Ensure it is always visible which address was used, supporting auditability and role clarity.
 
@@ -92,7 +92,7 @@ Ensure it is always visible which address was used, supporting auditability and 
 
 Every message clearly indicates which identity was used.
 
-## Option 3 (Recommended): Send Mail As the New Address
+## Step 3 (Recommended): Send Mail As the New Address
 
 Reply using the correct identity without switching accounts.
 
@@ -100,14 +100,29 @@ Reply using the correct identity without switching accounts.
 
 ### Step 3.1 Configuration (Primary Gmail)
 
-1. Settings / **Accounts and Import**
+1. Settings / View All Settings / **Accounts and Import**
 2. Under **Send mail as**, click **Add another email address**
 3. Enter the **New Gmail address Name (or New Gmail address)**
 4. Enter the **New Gmail address**
 5. Click "Next Step"
 6. Click "Send Verification" and close the window.
-7. Confirm via the verification email Google sends. (It may appear in "Updates" tab.)
+7. Open the verification email Google sends to the Primary Gmail. (It may appear in "Updates" tab.)
+8. Click "Confirm" on the verification email.
 
 ### Verify
 
 Replies can select the appropriate **From** address directly.
+
+---
+
+## Sending Mail From the Correct Identity
+
+When composing a new message in the Primary Gmail:
+
+1. Click **Compose**
+2. Ensure the **From** field is visible. If not Settings / View all Settings / Accounts and Import and ensure it has been verified. 
+3. Once the New Gmail has been verified, you'll be able to select the appropriate role-based Gmail address from the dropdown in the "From" field.
+
+Gmail remembers the selected address per conversation, and can be
+configured to automatically reply using the address the message was
+originally sent to.
